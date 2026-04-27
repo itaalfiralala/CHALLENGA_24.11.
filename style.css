@@ -1,0 +1,117 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* BANNER */
+.banner {
+    background-image: url('beb.jpg'); /* Ganti banner.jpg dengan nama file gambarmu */
+    background-repeat: no-repeat;
+    background-position: left center;
+    
+    /* 3. PENTING: Gunakan warna biru yang sama dengan gambar agar terlihat penuh/menyambung */
+    background-color: #3baed4; 
+    
+    /* 4. Gunakan 'contain' supaya ilustrasi komputer di kiri tidak terpotong */
+    background-size: contain; 
+    
+    /* 5. Atur tinggi banner */
+    height: 250px; 
+    
+    /* 6. Gunakan Flexbox untuk mendorong teks ke KANAN */
+    display: flex;
+    justify-content: flex-end; /* Menggeser teks ke kanan */
+    align-items: center;      /* Teks di tengah secara vertikal */
+    padding-right: 80px;
+}
+.banner h2 {
+    color: white;
+    font-size: 45px;          /* Ukuran teks besar agar tegas */
+    font-family: 'Arial Black', sans-serif;
+    line-height: 1;
+    margin: 0;
+    text-align: right;        /* Teks rata kanan */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+.banner h2 span {
+    color: yellow;
+}
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    background-color: #f0f0f0; /* Warna abu-abu terang sesuai modul */
+    padding-right: 50px;
+}
+
+.navbar a {
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar a:hover {
+    background-color: #999;
+}
+
+/* CONTAINER FLEXBOX */
+.container {
+    display: flex;
+    max-width: 1000px;      /* Lebar maksimal agar tidak melar */
+    margin: 20px auto;      /* Otomatis di tengah */
+    gap: 20px;
+    background-color: white;
+}
+
+.biodata {
+    flex: 1;
+    background-color: #b2dfdb;
+    padding: 20px;
+    text-align: left;
+}
+.biodata img {
+    width: 150px;           /* Ukuran foto yang rapi */
+    height: auto;
+    border: 4px solid white;
+    display: block;
+    margin-bottom: 15px;
+}
+/* PENGALAMAN */
+.pengalaman {
+    flex: 2;
+    padding: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #999;
+}
+
+th {
+    background-color: #80cbc4;
+    padding: 10px;
+}
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    background-color: #ccc;
+    padding: 10px;
+}
